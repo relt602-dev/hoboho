@@ -720,8 +720,11 @@
       "filePath": "media/15_Fri-04Dec-1800_reel_short-video.mp4",
       "caption": "A short video can show what your business does in seconds.\n\nYour product, how it works and the result it gives can all be shown clearly, then shared wherever your customers spend time.\n\nRobosys plans, produces and edits short videos for your business.\n\nLet's make your next video. Send us a message.\n\n#VideoMarketing #ShortFormVideo #ReelsMarketing #VideoProduction #Robosys",
       "mediaType": "REELS",
-      "status": "ready",
-      "thumbOffset": 4500
+      "status": "posted",
+      "thumbOffset": 4500,
+      "postedAt": "2026-12-05",
+      "permalink": "https://www.instagram.com/reel/DgjWZKwpsiL/",
+      "permalinkFacebook": "POSTED:2154319635208844"
     },
     {
       "slug": "16_Sat-05Dec-0600_reel_customer-records",
