@@ -744,8 +744,11 @@
       "filePath": "media/17_Sat-05Dec-1800_reel_launch-campaign.mp4",
       "caption": "Something new deserves more than a single post.\n\nA launch campaign builds interest before the day, makes a clear announcement and keeps people talking in the weeks after.\n\nRobosys plans and runs launch campaigns for new products, services and offers.\n\nTell us what's coming next.\n\n#ProductLaunch #LaunchCampaign #CampaignPlanning #BrandLaunch #Robosys",
       "mediaType": "REELS",
-      "status": "ready",
-      "thumbOffset": 2500
+      "status": "posted",
+      "thumbOffset": 2500,
+      "postedAt": "2026-12-07",
+      "permalink": "https://www.instagram.com/reel/DgofzpgoqJD/",
+      "permalinkFacebook": "/reel/1135375325994457/"
     },
     {
       "slug": "01_Mon-07Dec-0600_reel_stock-replenishment",
