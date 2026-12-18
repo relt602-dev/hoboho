@@ -980,8 +980,11 @@
       "filePath": "media/08_Thu-17Dec-1800_reel_conversations.mp4",
       "caption": "Every comment and message is a chance to connect with someone interested in your business.\n\nReplying well, and in good time, turns followers into conversations and conversations into customers.\n\nRobosys manages your social channels day to day, from planning posts to answering people.\n\nLet's grow your community. Send us a message.\n\n#SocialMediaManagement #CommunityBuilding #CustomerEngagement #ContentMarketing #Robosys",
       "mediaType": "REELS",
-      "status": "ready",
-      "thumbOffset": 2500
+      "status": "posted",
+      "thumbOffset": 2500,
+      "postedAt": "2026-12-18",
+      "permalink": "https://www.instagram.com/reel/DhGMyM6OEOh/",
+      "permalinkFacebook": "/reel/2334515727462883/"
     },
     {
       "slug": "09_Fri-18Dec-0600_reel_more-customers-more-work",
